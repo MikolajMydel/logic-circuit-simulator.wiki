@@ -1,0 +1,3 @@
+- **[Installation](https://github.com/isayni/logic/wiki/installation)**
+- **[User Manual](https://github.com/isayni/logic/wiki/manual)**
+- **[FAQ](https://github.com/isayni/logic/wiki/faq)**
