@@ -10,7 +10,7 @@ npm ci
 ```
 uruchom skrypt build
 ```
-npm build
+npm run build
 ```
 uruchom swój serwer www w katalogu *build*
 
