@@ -14,5 +14,5 @@ npm build
 ```
 run your server inside the build directory
 
-## Download built package
+## Download a built package
 download from [link](https://github.com/isayni/logic/)
