@@ -7,7 +7,7 @@ W dolnej części naszej aplikacji znajdują się domyślne bramki.
 
 ![image](https://user-images.githubusercontent.com/53522135/156900991-af8c9f73-0ab2-4ff2-af86-71f1c08a9b95.png)
 
-Jeśli chcemy zastosować jakąś bramkę, to wystarczy ją przeciągnąć, na obszar roboczy, a jak skasować z obszaru wystarczy ją z powrotem przeciągnąć na dolny pasek.
+Jeśli chcemy zastosować jakąś bramkę, to wystarczy ją przeciągnąć, na obszar roboczy, a jak skasować z obszaru to ją z powrotem przeciągnąć na dolny pasek.
 
 ![image](https://user-images.githubusercontent.com/53522135/156901459-10adc465-1bc8-46e5-957a-e228ded8b50d.png)
 
