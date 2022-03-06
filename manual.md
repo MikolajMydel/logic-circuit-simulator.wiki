@@ -25,13 +25,13 @@ Chcąc skasować lub nadać nazwę wystarczy nacisnąć prawym przyciskiem myszk
 
 ![image](https://user-images.githubusercontent.com/53522135/156901635-ad090cfb-0d9f-42dd-91ff-5583f8de6c22.png)
 
-## Menu
+### Menu
 
 Za to na górnym pasku są przyciski od konfiguracji aplikacji
 
 ![image](https://user-images.githubusercontent.com/53522135/156901065-c4b8ecb9-f133-4c07-bee7-bcf8ed1450c4.png)
 
-### Zapisz bramkę
+#### Zapisz bramkę
 
 Jak klikniemy Zapisz bramkę, to wyskakuje nam okno z możliwością nadania nazwy i kolorem nowej bramki.
 
@@ -43,7 +43,7 @@ Nowa bramka pojawi nam się na dolnym pasku.
 
 ![image](https://user-images.githubusercontent.com/53522135/156902190-e20cae13-d924-44d8-8e01-eda4b029620c.png)
 
-### Wyczyść
+#### Wyczyść
 
 Jeśli chcemy wyczyścić obszar roboczy, wystarczy kliknąć na przycisk Wyczyść na górnym pasku.
 
@@ -51,7 +51,7 @@ Jeśli chcemy wyczyścić obszar roboczy, wystarczy kliknąć na przycisk Wyczy�
 
 ![image](https://user-images.githubusercontent.com/53522135/156902275-1790f848-4f70-4536-ae22-eaa89640bb77.png)
 
-### Projekt
+#### Projekt
 
 Klikając Projekt, możemy zmieniać, dodawać lub kasować je. 
 
@@ -59,7 +59,7 @@ Klikając Projekt, możemy zmieniać, dodawać lub kasować je.
 
 ![image](https://user-images.githubusercontent.com/53522135/156902319-69d3123a-fa90-4843-90b2-687398da8687.png)
 
-### Ustawienia
+#### Ustawienia
 
 Klikając na ustawienia, na środku aplikacji pojawia nam się okno do personalizacji.
 
