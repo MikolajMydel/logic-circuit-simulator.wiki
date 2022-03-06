@@ -9,10 +9,6 @@ W dolnej części naszej aplikacji znajdują się domyślne bramki.
 
 ![image](https://user-images.githubusercontent.com/53522135/156900991-af8c9f73-0ab2-4ff2-af86-71f1c08a9b95.png)
 
-Jeśli chcemy zastosować jakąś bramkę, to wystarczy ją przeciągnąć na obszar roboczy, a jak skasować z obszaru to ją z powrotem przeciągnąć na dolny pasek.
-
-![image](https://user-images.githubusercontent.com/53522135/156901459-10adc465-1bc8-46e5-957a-e228ded8b50d.png)
-
 Jak klikniemy na lewy pasek to pojawia nam się wejście. Domyślnie wyłączony, jeśli chcemy włączyć to naciskamy na niego scroll'em, a jak przesunąć to przytrzymać lewym przyciskiem myszki na szary trójkąt obok. 
 
 ![image](https://user-images.githubusercontent.com/53522135/156901514-2311c190-83cd-463d-90f9-685f114462e7.png)
@@ -24,6 +20,12 @@ Podobnie jest z paskiem po prawej części aplikacji, naciskając pojawiają nam
 Chcąc skasować lub nadać nazwę wystarczy nacisnąć prawym przyciskiem myszki na dane wejście/wyjście.
 
 ![image](https://user-images.githubusercontent.com/53522135/156901635-ad090cfb-0d9f-42dd-91ff-5583f8de6c22.png)
+
+## Bramki i połączenia
+
+Jeśli chcemy zastosować jakąś bramkę, to wystarczy ją przeciągnąć na obszar roboczy, a jak skasować z obszaru to ją z powrotem przeciągnąć na dolny pasek.
+
+![image](https://user-images.githubusercontent.com/53522135/156901459-10adc465-1bc8-46e5-957a-e228ded8b50d.png)
 
 Chcąc połączyć bramkę z wejściem/wyjściem, naciskamy najpierw na wejście, a następnie na któreś z wejść bramki. Tak samo jest w przypadku wyjścia. Jeśli chcemy skasować połączenie wystarczy na nie nacisnąć.
 
