@@ -1,4 +1,4 @@
-## Jak działa aplikacja?
+# Jak działa aplikacja?
 Aby zacząć tworzyć różne bramki logiczne, musimy nadać nazwę projektowi i nacisnąć zielony.
 
 ![image](https://user-images.githubusercontent.com/53522135/156900914-fe2a7d36-71f2-4aaf-b939-38f55e742aaf.png)
@@ -69,7 +69,7 @@ Możemy zmienić długość interwału bramek, rozmiary siatki lub całkowicie j
 
 ![image](https://user-images.githubusercontent.com/53522135/156901124-14d92bc0-2f81-4444-ad67-203c75f9c00a.png)
 
-## Bramki i połączenia
+# Bramki i połączenia
 
 Jeśli chcemy zastosować jakąś bramkę, to wystarczy ją przeciągnąć na obszar roboczy, a jak skasować z obszaru to ją z powrotem przeciągnąć na dolny pasek.
 
