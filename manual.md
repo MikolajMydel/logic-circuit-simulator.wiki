@@ -33,8 +33,8 @@ Na górnym pasku są przyciski od konfiguracji aplikacji
 
 #### Zapisz bramkę
 
-Jak klikniemy Zapisz bramkę, to wyskakuje nam okno z możliwością nadania nazwy i kolorem nowej bramki.
-Zostanie utworzona nowa bramka na podstawie obecnego stany obszaru roboczego.
+Jak klikniemy Zapisz bramkę, to wyskakuje nam okno z możliwością nadania nazwy i koloru dla nowej bramki.
+Zostanie utworzona nowa bramka na podstawie obecnego stanu obszaru roboczego.
 
 ![image](https://user-images.githubusercontent.com/53522135/156902135-582bd395-19d6-48e2-9294-aaaffe60c5ee.png)
 
