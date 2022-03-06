@@ -78,3 +78,23 @@ Jeśli chcemy zastosować jakąś bramkę, to wystarczy ją przeciągnąć na ob
 Chcąc połączyć bramkę z wejściem/wyjściem, naciskamy najpierw na wejście, a następnie na któreś z wejść bramki. Tak samo jest w przypadku wyjścia. Jeśli chcemy skasować połączenie wystarczy na nie nacisnąć.
 
 ![image](https://user-images.githubusercontent.com/53522135/156901933-188ddb5d-f4c6-47cc-8b16-2f5e756a7823.png)
+
+## Grupy
+
+Jeśli mamy dwa lub więcej wejść możemy je zgrupować. 
+
+![image](https://user-images.githubusercontent.com/53522135/156923631-85ce5153-65ab-4d90-83aa-13da968d2e0e.png)
+
+![image](https://user-images.githubusercontent.com/53522135/156923644-57a145b4-a649-46ba-84c6-30bb8960bac8.png)
+
+Jak będziemy je włączać to będzie nam zliczało ich wartości, według systemy binarnego.
+
+![image](https://user-images.githubusercontent.com/53522135/156924381-82d82fe2-d52b-4f28-8de9-981bb3e6b623.png)
+
+Klikając prawym przyciskiem myszki na grupę, możemy nadać nazwę, skasować ją lub zmienić jej system.
+
+![image](https://user-images.githubusercontent.com/53522135/156924509-66e4c316-486c-45d6-a943-90538feb124b.png)
+
+Jak klikniemy na ZM, zmieni nam się system. Wtedy wejście/wyjście z największą wartością, będzie odpowiadała za zmianę znaku (czy liczba będzie dodatnia, czy ujemna). 
+
+![image](https://user-images.githubusercontent.com/53522135/156924598-86900ed1-7dfa-497c-82fd-957eea15b098.png)
