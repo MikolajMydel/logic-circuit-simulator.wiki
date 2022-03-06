@@ -25,16 +25,6 @@ Chcąc skasować lub nadać nazwę wystarczy nacisnąć prawym przyciskiem myszk
 
 ![image](https://user-images.githubusercontent.com/53522135/156901635-ad090cfb-0d9f-42dd-91ff-5583f8de6c22.png)
 
-## Bramki i połączenia
-
-Jeśli chcemy zastosować jakąś bramkę, to wystarczy ją przeciągnąć na obszar roboczy, a jak skasować z obszaru to ją z powrotem przeciągnąć na dolny pasek.
-
-![image](https://user-images.githubusercontent.com/53522135/156901459-10adc465-1bc8-46e5-957a-e228ded8b50d.png)
-
-Chcąc połączyć bramkę z wejściem/wyjściem, naciskamy najpierw na wejście, a następnie na któreś z wejść bramki. Tak samo jest w przypadku wyjścia. Jeśli chcemy skasować połączenie wystarczy na nie nacisnąć.
-
-![image](https://user-images.githubusercontent.com/53522135/156901933-188ddb5d-f4c6-47cc-8b16-2f5e756a7823.png)
-
 ## Menu
 
 Za to na górnym pasku są przyciski od konfiguracji aplikacji
@@ -79,3 +69,12 @@ Możemy zmienić długość interwału bramek, rozmiary siatki lub całkowicie j
 
 ![image](https://user-images.githubusercontent.com/53522135/156901124-14d92bc0-2f81-4444-ad67-203c75f9c00a.png)
 
+## Bramki i połączenia
+
+Jeśli chcemy zastosować jakąś bramkę, to wystarczy ją przeciągnąć na obszar roboczy, a jak skasować z obszaru to ją z powrotem przeciągnąć na dolny pasek.
+
+![image](https://user-images.githubusercontent.com/53522135/156901459-10adc465-1bc8-46e5-957a-e228ded8b50d.png)
+
+Chcąc połączyć bramkę z wejściem/wyjściem, naciskamy najpierw na wejście, a następnie na któreś z wejść bramki. Tak samo jest w przypadku wyjścia. Jeśli chcemy skasować połączenie wystarczy na nie nacisnąć.
+
+![image](https://user-images.githubusercontent.com/53522135/156901933-188ddb5d-f4c6-47cc-8b16-2f5e756a7823.png)
