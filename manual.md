@@ -5,9 +5,13 @@ Aby zacząć tworzyć różne bramki logiczne, musimy nadać nazwę projektowi i
 
 ## Obszary
 
+### Bramki
+
 W dolnej części naszej aplikacji znajdują się domyślne bramki.
 
 ![image](https://user-images.githubusercontent.com/53522135/156900991-af8c9f73-0ab2-4ff2-af86-71f1c08a9b95.png)
+
+### Wejścia/Wyjścia
 
 Jak klikniemy na lewy pasek to pojawia nam się wejście. Domyślnie wyłączony, jeśli chcemy włączyć to naciskamy na niego scroll'em, a jak przesunąć to przytrzymać lewym przyciskiem myszki na szary trójkąt obok. 
 
@@ -31,11 +35,13 @@ Chcąc połączyć bramkę z wejściem/wyjściem, naciskamy najpierw na wejście
 
 ![image](https://user-images.githubusercontent.com/53522135/156901933-188ddb5d-f4c6-47cc-8b16-2f5e756a7823.png)
 
-## Ustawienia
+## Menu
 
 Za to na górnym pasku są przyciski od konfiguracji aplikacji
 
 ![image](https://user-images.githubusercontent.com/53522135/156901065-c4b8ecb9-f133-4c07-bee7-bcf8ed1450c4.png)
+
+### Zapisz bramkę
 
 Jak klikniemy Zapisz bramkę, to wyskakuje nam okno z możliwością nadania nazwy i kolorem nowej bramki.
 
@@ -47,17 +53,23 @@ Nowa bramka pojawi nam się na dolnym pasku.
 
 ![image](https://user-images.githubusercontent.com/53522135/156902190-e20cae13-d924-44d8-8e01-eda4b029620c.png)
 
+### Wyczyść
+
 Jeśli chcemy wyczyścić obszar roboczy, wystarczy kliknąć na przycisk Wyczyść na górnym pasku.
 
 ![image](https://user-images.githubusercontent.com/53522135/156902270-a2dd7f4e-6113-4cfe-8cf1-78b157de0ac5.png)
 
 ![image](https://user-images.githubusercontent.com/53522135/156902275-1790f848-4f70-4536-ae22-eaa89640bb77.png)
 
+### Projekt
+
 Klikając Projekt, możemy zmieniać, dodawać lub kasować je. 
 
 ![image](https://user-images.githubusercontent.com/53522135/156902313-32e637ab-6433-48c0-ae09-4573f5e4faa3.png)
 
 ![image](https://user-images.githubusercontent.com/53522135/156902319-69d3123a-fa90-4843-90b2-687398da8687.png)
+
+### Ustawienia
 
 Klikając na ustawienia, na środku aplikacji pojawia nam się okno do personalizacji.
 
