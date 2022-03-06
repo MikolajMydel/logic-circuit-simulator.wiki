@@ -31,7 +31,7 @@ Chcąc połączyć bramkę z wejściem/wyjściem, naciskamy najpierw na wejście
 
 ![image](https://user-images.githubusercontent.com/53522135/156901933-188ddb5d-f4c6-47cc-8b16-2f5e756a7823.png)
 
-## Personalizacja / Ustawienia
+## Ustawienia
 
 Za to na górnym pasku są przyciski od konfiguracji aplikacji
 
