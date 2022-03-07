@@ -38,11 +38,11 @@ Zostanie utworzona nowa bramka na podstawie obecnego stanu obszaru roboczego.
 
 ![image](https://user-images.githubusercontent.com/53522135/156902135-582bd395-19d6-48e2-9294-aaaffe60c5ee.png)
 
-![image](https://user-images.githubusercontent.com/53522135/156902163-38f2200e-155b-47ae-9924-86658c399b48.png)
+![image](https://user-images.githubusercontent.com/77996376/157032752-4b269eae-47eb-4f09-b876-628e4a86d135.png)
 
 Nowa bramka pojawi nam się na dolnym pasku.
 
-![image](https://user-images.githubusercontent.com/53522135/156902190-e20cae13-d924-44d8-8e01-eda4b029620c.png)
+![image](https://user-images.githubusercontent.com/77996376/157032801-bcd32fc6-2a92-4c5b-b0ab-f41157b5e8d0.png)
 
 #### Wyczyść
 
@@ -86,7 +86,7 @@ Jeśli mamy dwa lub więcej wejść możemy je zgrupować, przenosząc jedno na 
 
 ![image](https://user-images.githubusercontent.com/53522135/156923631-85ce5153-65ab-4d90-83aa-13da968d2e0e.png)
 
-![image](https://user-images.githubusercontent.com/53522135/156923644-57a145b4-a649-46ba-84c6-30bb8960bac8.png)
+![image](https://user-images.githubusercontent.com/77996376/157032934-a729e22c-f0eb-4f20-bca5-1d939ecea640.png)
 
 Wartości poszczególnych bitów takiego elementu będą tworzyły liczbę wyświetlaną wyżej.
 
@@ -94,11 +94,11 @@ Wartości poszczególnych bitów takiego elementu będą tworzyły liczbę wyśw
 
 Klikając prawym przyciskiem myszki na grupę, możemy nadać jej nazwę, skasować ją lub zmienić najstarszy bit na bit znaku,
 
-![image](https://user-images.githubusercontent.com/53522135/156924509-66e4c316-486c-45d6-a943-90538feb124b.png)
+![image](https://user-images.githubusercontent.com/77996376/157033112-0e06c4d7-64f9-4891-808e-b60e535ac8ac.png)
 
-Gdy klikniemy  'ZM', ostatni bit będzie traktowany jako bit znaku, czyli, że wartość będzie ujemna. 
+Gdy klikniemy  'ZM', ostatni bit będzie traktowany jako bit znaku, czyli, że wartość będzie ujemna. Wyświetlacz zmieni kolor na bordowy
 
-![image](https://user-images.githubusercontent.com/77996376/156936012-d384c89e-a96a-4930-8f9f-a7e3b59b3e7d.png)
+![image](https://user-images.githubusercontent.com/77996376/157033163-8c98ab3a-a9db-49c4-b78c-54a10570e448.png)
 
 Małym przyciskiem pod wyświetlaczem, możemy zwinąć cały wielobitowy element, zostawiając sam wyświetlacz z liczbą
 
