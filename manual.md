@@ -86,6 +86,8 @@ Jeśli mamy dwa lub więcej wejść możemy je zgrupować, przenosząc jedno na 
 
 ![image](https://user-images.githubusercontent.com/53522135/156923631-85ce5153-65ab-4d90-83aa-13da968d2e0e.png)
 
+Poszczególne piny grupy możemy usunąć klikając w nie prawym przyciskiem myszy
+
 ![image](https://user-images.githubusercontent.com/77996376/157032934-a729e22c-f0eb-4f20-bca5-1d939ecea640.png)
 
 Wartości poszczególnych bitów takiego elementu będą tworzyły liczbę wyświetlaną wyżej.
@@ -96,7 +98,7 @@ Klikając prawym przyciskiem myszki na grupę, możemy nadać jej nazwę, skasow
 
 ![image](https://user-images.githubusercontent.com/77996376/157033112-0e06c4d7-64f9-4891-808e-b60e535ac8ac.png)
 
-Gdy klikniemy  'ZM', ostatni bit będzie traktowany jako bit znaku, czyli, że wartość będzie ujemna. Wyświetlacz zmieni kolor na bordowy
+Gdy klikniemy 'Bit Znaku', ostatni bit będzie traktowany jako bit znaku, czyli, że wartość będzie ujemna, gdy przyjmie wartość 1. Wyświetlacz zmieni kolor na bordowy.
 
 ![image](https://user-images.githubusercontent.com/77996376/157033163-8c98ab3a-a9db-49c4-b78c-54a10570e448.png)
 
